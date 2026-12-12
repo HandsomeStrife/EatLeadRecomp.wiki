@@ -60,7 +60,7 @@ The prompt on screen shows the right buttons for what you are using.
 - **One skip covers the whole scene.** When several cutscenes play one after another, they are all skipped, up to the
   moment you can move again.
 - Where the game doesn't open its pause menu on START, the prompt changes to **START  Skip cutscene**: press **START**
-  again to skip.
+  (**Esc** on a keyboard) again to skip.
 - Fights with button prompts (the boss "press the button" sections) are part of the game. There is no skip prompt in
   them, and they can't be skipped.
 - Story movies skip with **A** or **START**.
@@ -71,7 +71,8 @@ The prompt on screen shows the right buttons for what you are using.
 You can switch this off in [PC Settings](PC-Settings) (**Game** page, **Skippable cutscenes**).
 
 To skip every cutscene without pressing anything, turn on **Skip cutscenes automatically** on the same page. It is off
-to start with. Fights with button prompts still play.
+to start with. Fights with button prompts still play, and story movies are not skipped for you: they still skip with
+**A** or **START**.
 
 ## Changing keys
 

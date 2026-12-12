@@ -27,7 +27,8 @@ There are two **Report a problem** buttons. They make the same report.
 4. Choose **Save report**.
 5. It says where it saved the file. **Open folder** shows it to you. **Close** goes back to the menu.
 
-**B** or **Esc** leaves the report at any time. What you chose and typed is kept for next time, until you save a
+**B** or **Esc** leaves the report at any time. While you are typing, the first **Esc** only finishes typing (your text
+is kept), and a second **Esc** leaves. What you chose and typed is kept for next time, until you save a
 report.
 
 ### If the game won't start

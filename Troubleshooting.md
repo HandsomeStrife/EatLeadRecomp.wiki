@@ -119,8 +119,9 @@ To see the frame rate, press **F3**. See [Keys and tools](Keys-and-tools).
 
 ### The game pauses when I click another window
 
-That's on purpose. **Pause in the background** and **Mute in the background** are on to start with. You can turn them off
-on the **Game** page of PC Settings.
+That's on purpose. **Pause in the background** and **Mute in the background** are on to start with. You can turn
+them off in PC Settings: **Pause in the background** is on the **Game** page, **Mute in the background** on the
+**Audio** page.
 
 To use the controller while another window is in front, turn on **Controller in the background**.
 

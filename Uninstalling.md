@@ -14,8 +14,7 @@ It asks up to two questions.
 - It only asks this if the setup copied the game. If you play straight from your `.iso` file, or from your own folder,
   it doesn't ask, and never touches them.
 
-**2. "Also delete your saves and settings?"**
-- This means every save slot.
+**2. "Also delete your saves (every save slot) and settings?"**
 - **No** is already selected. Click **Yes** only if you want them deleted.
 - **No** keeps them, so they are there if you install again.
 

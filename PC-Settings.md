@@ -62,7 +62,8 @@ Most changes happen straight away. Some rows have a tag:
 | **Game icon from your disc** | Your shortcuts and the game window use the icon on your Eat Lead disc. The taskbar button changes at the next start. Off: the port's own icon. | On |
 
 The mouse cursor also hides by itself when you use the controller or the keyboard, and comes back when you move the
-mouse, click or turn the wheel. **Hide the mouse cursor** is only for when you use neither.
+mouse, click or turn the wheel. **Hide the mouse cursor** is separate: it hides the cursor when the mouse has been left
+still, even if you haven't touched anything else.
 
 ## Graphics
 

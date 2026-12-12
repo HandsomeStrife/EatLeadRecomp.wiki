@@ -68,7 +68,8 @@ last played it.
 - **Deleting always asks first, with No selected.** A deleted slot goes to the **Recycle Bin**, so you can still get it
   back. Deleting **Save 1** empties it instead: it stays in the list, ready for a new game.
 - If Windows asks whether to delete the slot permanently (for example when it is too big for the Recycle Bin) and you
-  say No, nothing is deleted.
+  say No, nothing is deleted. For **Save 1**, part of it may already be in the Recycle Bin by then, and the game says
+  so.
 - You can't switch slots while you're playing: switching always restarts the game.
 
 The game's own options (volumes, brightness, aim speed, invert) are in PC Settings, so they are the same in every slot.
@@ -79,14 +80,13 @@ Each time the game starts, it keeps a copy of that slot's save, if it changed si
 three, in the slot's `save-backups` folder (`1` is the newest). See [Where your saves are](#where-your-saves-are).
 
 To go back to one, quit the game and copy the `B13EBABEBABEBABE` folder from inside a numbered backup over the one next
-to `save-backups`. These copies only last three changes: once the game saves again, the next starts copy that.
+to `save-backups`. These copies only last three changes: once the game saves again, the next start copies that.
 
 ## If a save looks damaged
 
 A crash while saving can leave a save damaged (the wrong size, or not laid out the way the game writes saves). If the
-game finds one:
-- it doesn't back it up, so it doesn't push out a good copy,
-- it puts a copy of your last good save in `save-backups\before-damage\<date and time>`. The game never replaces or
+game finds one, it doesn't back it up, so it doesn't push out a good copy. If the game has a good backup of that slot:
+- it puts a copy of that last good save in `save-backups\before-damage\<date and time>`. The game never replaces or
   removes that copy, even after you start over and save many times,
 - before the game starts, a message says so, with a button that opens that folder. It shows until you press **OK**, and
   comes back only if a different save goes bad later.
