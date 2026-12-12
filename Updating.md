@@ -22,6 +22,14 @@ current version.
 
 If you play the portable `.zip` copy from a folder the game can't write to, it opens the download page instead.
 
+## If you play from Recomp Launcher
+
+When **Recomp Launcher** starts the game, the launcher keeps it up to date, so the game doesn't check for updates or
+offer them itself. Update or change version in Recomp Launcher.
+
+On the **Updates** page of PC Settings, the update rows are hidden, and a row says **Updates come from Recomp
+Launcher**. **Verify game files**, **Open the install wizard** and **Report a problem** still work there.
+
 ## Playtest versions
 
 Playtest versions are always offered the next playtest version. You don't need to change any setting for that.
@@ -45,11 +53,15 @@ The setup's **All set!** screen also has a **Check for updates when the game sta
 Saves and settings are kept either way.
 
 **To go back yourself:**
-1. Open **Options**, then **PC Settings**, then the **Updates** page.
+1. Open **Options** (PC Settings opens), then the **Updates** page.
 2. Choose **Roll back to the previous version**, and say yes.
+   This row only shows when there is a previous version to go back to.
 3. Quit and start the game again. It goes back at that start.
 
 This only works if **Keep the previous version** is on. It is on to start with. Only one previous version is kept.
+
+The previous version plays **Save 1**, because older versions don't have save slots. See
+[Saves](Saves#updates-and-uninstalling).
 
 ## If an update was interrupted
 

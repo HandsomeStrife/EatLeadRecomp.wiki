@@ -5,30 +5,43 @@ why.
 
 ## Where the button is
 
-The **Report a problem** link is at the **bottom of the setup window**: the screens that set up the game, before it
-starts. It is on every setup screen.
+There are two **Report a problem** buttons. They make the same report.
 
-There isn't one inside the game yet. We're working on it.
+- **In the game:** open **Options** (PC Settings opens), go to the **Updates** page and choose **Report a problem**. In a
+  level, open it from the pause menu, so the game stays paused.
+- **In the setup window**, if the game won't start: the **Report a problem** link is at the bottom of every setup
+  screen (the screens that set up the game, before it starts).
 
 <!-- SCREENSHOT: images/report-link.png | Bottom of the setup window: the 'Report a problem' and 'Quit' links, with the 'Saved ... on your Desktop' message under them -->
 *The Report a problem link, at the bottom of the setup window.*
 
 ## Making a report
 
-### If the problem happened while setting up
+### In the game
+
+1. Open **Options**, then the **Updates** page, and choose **Report a problem**.
+2. Under **What kind of problem?**, pick one, such as **Crash**, **Graphics glitch** or **Sound problem**. Use left and
+   right, or **A**, so a controller needs no typing.
+3. **What happened?** is optional. With a keyboard, select the box and type. Press **Tab** or **Esc** when you're done.
+   With a controller, you can leave it empty.
+4. Choose **Save report**.
+5. It says where it saved the file. **Open folder** shows it to you. **Close** goes back to the menu.
+
+**B** or **Esc** leaves the report at any time. What you chose and typed is kept for next time, until you save a
+report.
+
+### If the game won't start
 
 1. Click **Report a problem** at the bottom of the setup window.
 2. A message says **Saved "EatLead-problem-report-....zip" on your Desktop.**
 
-### If the problem happened in the game
+If the setup window doesn't open by itself, you can still send the logs: see
+[If the game won't start at all](#if-the-game-wont-start-at-all).
 
-The setup window doesn't show by itself once the game is installed, so open it like this:
+### Where the file goes
 
-1. In the game, open **Options**, then **PC Settings**, then the **Updates** page.
-2. Choose **Open the install wizard**.
-3. Quit the game, then start it again. The setup window opens.
-4. Click **Report a problem** at the bottom.
-5. Click **Quit** next to it. Nothing is changed. Next time, the game starts as normal.
+The report is saved on your **Desktop** as `EatLead-problem-report-<date>-<time>.zip`. If the Desktop can't be used, it
+goes in a **reports** folder next to the game's logs, and the game tells you where.
 
 Make the report **soon after** the problem. The report includes the game's three newest logs, and each start of the
 game makes a new one.
@@ -36,14 +49,15 @@ game makes a new one.
 ## What's in the report
 
 The zip file holds:
+- what you typed in **What happened?** (from the game's report only), exactly as you typed it,
 - a description of your PC: the Windows version, processor, memory, graphics card, graphics driver and free disk space,
 - the port's version number, and whether the game is installed properly,
 - your PC Settings,
 - where your game files are (the install record),
 - the update history,
-- the three newest game logs.
+- the three newest game logs, including the one from this session.
 
-Your Windows user name and your PC's name are taken out of every file before the zip is saved. It does not include
+Your Windows user name and your PC's name are taken out of every file before the zip is saved, except what you typed. It does not include
 your saves. Folder names are left in, such as where your game file is. You can open the zip and read every file to
 check.
 
@@ -64,7 +78,8 @@ If you have a GitHub account, you can instead open an issue on the
 
 ## If the game won't start at all
 
-If the game closes before you can reach PC Settings, you can send the log files yourself:
+If the game closes before you can reach PC Settings, and the setup window doesn't open, you can send the log files
+yourself:
 
 1. Press the **Windows key** and **R** together.
 2. Type `%LOCALAPPDATA%\EatLeadRecomp\logs` and press **Enter**.

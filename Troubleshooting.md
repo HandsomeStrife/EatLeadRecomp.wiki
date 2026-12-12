@@ -89,7 +89,7 @@ settings and game files.
 
 ### How do I switch between full screen and a window?
 
-Open **Options**, **PC Settings**, **Display**, **Window mode**. Choose **Windowed**, **Borderless fullscreen** (the
+Open **Options** (PC Settings opens), **Display**, **Window mode**. Choose **Windowed**, **Borderless fullscreen** (the
 default) or **Exclusive fullscreen**.
 
 The setup screens always open in a window. The game goes back to your choice when you click **Play**.
@@ -98,6 +98,11 @@ The setup screens always open in a window. The game goes back to your choice whe
 
 **Keep aspect ratio** (on the **Display** page) is on to start with: it adds black bars instead of stretching the
 picture. Turn it off to fill the screen.
+
+### Dark areas look too dark
+
+On the **Display** page of PC Settings, set **Display type** to **PC monitor**, or raise **Brightness**. Both change
+straight away.
 
 ### The game runs slowly
 
@@ -119,13 +124,33 @@ on the **Game** page of PC Settings.
 
 To use the controller while another window is in front, turn on **Controller in the background**.
 
+### The mouse pointer disappears
+
+That's on purpose: it hides when you use the controller or the keyboard. Move the mouse, click or turn the wheel and it
+comes back.
+
 ### The mouse doesn't aim, or the keyboard does nothing
 
 Check **Controls**, **Keyboard and mouse** in PC Settings. It should be **Auto** or **Always**, not **Off**.
 
+### A cutscene can't be skipped, or the skip prompt shows while I'm playing
+
+Fights with button prompts can't be skipped: that is on purpose. Anything else, please
+[report it](Reporting-a-problem), and say which level you were in and what was happening.
+
+### Where did the game's Options screen go?
+
+**Options** now opens PC Settings, with the game's own options in it: the volumes on the **Audio** page,
+**Brightness** on **Display**, and **Invert vertical aim** and **Controller aim speed** on **Controls**. To have the
+original screen back, turn on **Use the game's own Options screen** on the **Game** page.
+
 ### How do I start a new game?
 
-See [Saves](Saves#continue-or-a-new-game).
+Use a new save slot, so your current game is kept. See [Saves](Saves#save-slots).
+
+### The game says a save looks damaged
+
+The game kept a copy of your last good save. See [Saves](Saves#if-a-save-looks-damaged).
 
 ### How do I quit?
 

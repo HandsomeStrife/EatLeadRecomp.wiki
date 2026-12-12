@@ -15,6 +15,7 @@ It asks up to two questions.
   it doesn't ask, and never touches them.
 
 **2. "Also delete your saves and settings?"**
+- This means every save slot.
 - **No** is already selected. Click **Yes** only if you want them deleted.
 - **No** keeps them, so they are there if you install again.
 

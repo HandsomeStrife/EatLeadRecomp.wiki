@@ -67,18 +67,16 @@ Another setting we may ask for: `eatlead.log_frame_stats true` writes the frame 
 | Key or button | What it does |
 |-|-|
 | **Shift** or **BACK**, held while the game starts | Goes to the menus instead of carrying on, when **Resume on launch** is on. |
-| **START**, then **Y** (keyboard: **Esc**, then **Q**) | Skips a cutscene. |
+| **START**, then **Y** (keyboard: **Esc**, then **Q**) | Skips a cutscene, and the ones that follow it. Where START opens no pause menu, press **START** (or **Esc**) again. |
 | **Enter**, **Esc** or **A** on the **Optimising shaders** screen | Skips the wait. Some objects may then appear late. |
+
+## Choose a save
+
+The **Choose a save** screen (see [Saves](Saves#save-slots)) has its own keys: **Enter** to play, **F2** to rename,
+**Delete** to delete and **Esc** to quit. On a controller: **A**, **Y**, **X** and **BACK**.
 
 ## Starting the game with a setting (advanced)
 
 Any setting can also be given when the game starts, as `--name=value`. For example, a shortcut whose target ends in
 `--eatlead.fps=30` starts the game at 30 frames per second. A setting given this way shows as **Locked** in PC Settings.
 You won't normally need this.
-
-## Coming in the next playtest
-
-> **Not in the current playtest yet.**
-
-The **Choose a save** screen for save slots (see [Saves](Saves#coming-in-the-next-playtest-save-slots)) will have its
-own keys: **Enter** to play, **F2** to rename, **Delete** to delete and **Esc** to quit.

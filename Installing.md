@@ -151,4 +151,8 @@ You can skip it with **Skip (some objects may appear late)**, or by pressing **E
 
 After that, the game starts full screen.
 
+Once the game has started, your shortcuts and the game window change to the icon on your Eat Lead disc. The taskbar
+button follows from the next start. To keep the port's own icon, turn off **Game icon from your disc** on the
+**Display** page of [PC Settings](PC-Settings).
+
 From now on, use the **Eat Lead** shortcut on your desktop or in the Start menu.

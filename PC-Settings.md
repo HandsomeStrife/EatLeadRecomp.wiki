@@ -2,13 +2,18 @@
 
 **PC Settings** is a menu the port adds to the game. It holds every PC option, so you never need to edit a file.
 
+The game's own options (volumes, brightness, aim speed, invert) are here too, the same in every save slot. The first
+time you play this version, your old values are copied over from your save, so nothing changes.
+
 ## Opening it
 
-1. From the main menu or the pause menu, open **Options**.
-2. Choose **PC Settings**.
+From the main menu or the pause menu, choose **Options**. PC Settings opens.
 
-<!-- SCREENSHOT: images/options-pc-settings-row.png | The game's Options menu with the PC Settings row highlighted -->
-*PC Settings in the game's Options menu.*
+<!-- SCREENSHOT: images/pc-settings-from-main-menu.png | PC Settings opened from the main menu with Options -->
+*PC Settings, opened with Options.*
+
+If you would rather have the game's original Options screen, turn on **Use the game's own Options screen** on the
+**Game** page. **Options** then opens the game's screen, with **PC Settings** at its bottom.
 
 ## Moving around
 
@@ -51,7 +56,13 @@ Most changes happen straight away. Some rows have a tag:
 | **Frame limit** | Caps how often the window is redrawn: Off, 30 or 60. The game's own speed doesn't change. | Off |
 | **Allow tearing (VRR)** | For screens with variable refresh rate (VRR), such as G-Sync and FreeSync screens, which change their refresh speed to match the game. Lets them show frames as soon as they are ready. Needs a restart. | On |
 | **Keep aspect ratio** | On: black bars instead of stretching the picture to fit the window. | On |
+| **Brightness** | The game's gamma: higher is brighter. Changes straight away. | 40% |
+| **Display type** | **TV (like the console)** or **PC monitor**. If dark areas look too dark on your monitor, try **PC monitor**, or raise **Brightness**. Changes straight away. | TV (like the console) |
 | **Hide the mouse cursor** | Hides the cursor over the window after it has been still for 3 or 10 seconds. | Off |
+| **Game icon from your disc** | Your shortcuts and the game window use the icon on your Eat Lead disc. The taskbar button changes at the next start. Off: the port's own icon. | On |
+
+The mouse cursor also hides by itself when you use the controller or the keyboard, and comes back when you move the
+mouse, click or turn the wheel. **Hide the mouse cursor** is only for when you use neither.
 
 ## Graphics
 
@@ -70,6 +81,18 @@ Most changes happen straight away. Some rows have a tag:
 - **Render path**: RTV (the default), Auto or ROV. RTV is fast and correct. ROV is slower and only for testing. Needs a restart.
 - **Decal flicker fix**: stops labels and decals flickering. Leave it on. Needs a restart.
 
+## Audio
+
+| Setting | What it does | Starts as |
+|-|-|-|
+| **Effects volume** | Gunfire, explosions and the world's sounds. | 75% |
+| **Music volume** | The soundtrack. | 75% |
+| **Voice volume** | Dialogue and Matt's lines. | 75% |
+| **Interface volume** | Menu sounds. | 75% |
+| **Mute in the background** | No sound while another window is in front. | On |
+
+A volume change applies at once. From the pause menu, it applies when you go back to the game.
+
 ## Controls
 
 | Setting | What it does | Starts as |
@@ -79,13 +102,14 @@ Most changes happen straight away. Some rows have a tag:
 | **Mouse sensitivity** | How far the view turns when you move the mouse. | |
 | **Zoom sensitivity** | Sensitivity while zoomed (Direct aim only). | 0.5x |
 | **Stick turn speed** | The mouse speed that equals a fully pushed stick (Through the stick only). | 55 |
-| **Invert mouse Y** | Mouse up looks down. Direct aim ignores the game's own Camera Invert option, so use this one. | Off |
+| **Invert vertical aim** | Up looks down, with the controller and the mouse alike. | Off |
 | **Aim assist with mouse** | Keeps the game's aim assist while aiming with the mouse. | Off |
 | **Walk speed** | How far the Walk key pushes the stick. Running is 100%. | 45% |
 | **Shift key** | The action Shift does. | Sprint |
 | **Ctrl key** | The action Ctrl does. | Crouch in cover |
 | **Alt key** | The action Alt does. | Walk (hold) |
 | **Keys in button prompts** | Shows your keys in the game's button prompts while you use keyboard and mouse. | On |
+| **Controller aim speed** | How fast the right stick turns the camera. The mouse has its own sensitivity. | 0.75x |
 | **Vibration** | Controller rumble. | On |
 | **Left stick dead zone** / **Right stick dead zone** | The dead zone is how far a stick can move before the game notices. Movement below this is ignored. Raise it if a stick drifts. | 0% |
 
@@ -100,14 +124,16 @@ One row for each action, with the keys and mouse buttons that do it. See [Contro
 | **Language** | The language of the game's text: Follow the system, English, Français, Deutsch, Italiano or Español. Needs a restart. | English |
 | **Skip intro movies** | Starts straight at the title screen, without the logo movies. Needs a restart. | On |
 | **Skippable cutscenes** | In a cutscene, press START, then Y to skip it. Off keeps the original rules. | On |
+| **Skip cutscenes automatically** | Every cutscene skips by itself, with the ones that follow it. Fights with button prompts still play. | Off |
 | **Faster level loads** | Drops the 2-second minimum the game holds every loading screen. Needs a restart. | On |
 | **Faster saves** | Drops the 1 second the saving message stays after the save is done. | On |
 | **Pause in the background** | Opens the pause menu when you switch to another window during play. | On |
-| **Mute in the background** | No sound while another window is in front. | On |
 | **Controller in the background** | The controller keeps working while another window is in front. This row may not show on every PC. | Off |
 | **Resume on launch** | When the game starts, it carries on from your last checkpoint. Hold **Shift** or **BACK** while the game starts to go to the menu instead. Next start. | Off |
+| **Switch save** | Choose another save slot, or make a new one, when the game starts again. Each slot is a separate playthrough. Needs a restart: choose **Restart now**, or it happens the next time you start the game. See [Saves](Saves#save-slots). | |
 | **Quit items in menus** | **Quit Game** in the main menu and **Quit to Desktop** in the pause menu. | On |
-| **Reset all PC settings** | Puts every PC setting back to its default. The game's own options are not changed. | |
+| **Use the game's own Options screen** | **Options** opens the game's original screen again, with PC Settings at its bottom. Volume, brightness, aim speed and invert then come from that screen, are kept in each save slot, and leave PC Settings. | Off |
+| **Reset all PC settings** | Puts every setting in this menu back to its default, the game's own options (volumes, brightness, aim) included. Your saves are not changed. | |
 
 ## Updates
 
@@ -119,7 +145,14 @@ One row for each action, with the keys and mouse buttons that do it. See [Contro
 | **Keep the previous version** | Keeps the version before an update, so you can go back to it. | On |
 | **Roll back to the previous version** | Goes back to the version before the last update, at the next start. It asks first. | |
 | **Verify game files** | Checks every game file at the next start. On a hard disk this can take a few minutes. | |
-| **Open the install wizard** | Opens the setup screens at the next start: to change where the game files are, reinstall or repair, or to make a problem report. | |
+| **Open the install wizard** | Opens the setup screens at the next start: to change where the game files are, or to reinstall or repair. | |
+| **Report a problem** | Saves a report file (logs, settings, PC description) for you to send us. See [Reporting a problem](Reporting-a-problem). | |
+
+**Roll back to the previous version** only shows when there is a previous version to go back to.
+
+If you started the game from **Recomp Launcher**, the update rows are hidden. A row says **Updates come from Recomp
+Launcher**: update or change version there. **Verify game files**, **Open the install wizard** and **Report a problem**
+still work.
 
 Every page also has **Reset this page**, which puts that page's settings back to their defaults.
 

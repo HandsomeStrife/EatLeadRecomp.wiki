@@ -33,8 +33,8 @@ we won't link to downloads of it.
 - [Getting your game file](Getting-your-game-file): the .iso file, and why a PC disc drive can't read the disc.
 - [Controls](Controls): controller and keyboard and mouse, and changing keys.
 - [PC Settings](PC-Settings): every option in the PC Settings menu.
-- [Saves](Saves): where your progress is kept, and starting a new game.
-- [Updating](Updating): how updates work, and going back to the previous version.
+- [Saves](Saves): where your progress is kept, save slots, backups, and starting a new game.
+- [Updating](Updating): how updates work, going back to the previous version, and Recomp Launcher.
 - [Keys and tools](Keys-and-tools): extra keys for testing, such as the frame-rate display.
 - [Reporting a problem](Reporting-a-problem): how to send us a report.
 - [Troubleshooting](Troubleshooting): common problems and questions.

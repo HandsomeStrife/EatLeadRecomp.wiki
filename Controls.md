@@ -5,6 +5,8 @@ setting, **Auto**, the game follows whichever you used last.
 
 The on-screen button prompts change to match. With keyboard and mouse, they show your keys instead of Xbox buttons.
 
+The mouse pointer hides when you use the controller or the keyboard, and comes back when you move the mouse.
+
 ## Controller
 
 An Xbox controller works straight away. These are the game's own controls.
@@ -55,14 +57,25 @@ An Xbox controller works straight away. These are the game's own controls.
 Every cutscene can be skipped. Press **START**, then **Y**. On a keyboard, press **Esc**, then **Q**.
 The prompt on screen shows the right buttons for what you are using.
 
+- **One skip covers the whole scene.** When several cutscenes play one after another, they are all skipped, up to the
+  moment you can move again.
+- Where the game doesn't open its pause menu on START, the prompt changes to **START  Skip cutscene**: press **START**
+  again to skip.
+- Fights with button prompts (the boss "press the button" sections) are part of the game. There is no skip prompt in
+  them, and they can't be skipped.
+- Story movies skip with **A** or **START**.
+
 <!-- SCREENSHOT: images/skip-cutscene-prompt.png | In a cutscene after pressing START: the 'Skip cutscene' prompt (keyboard keys shown) -->
 *The skip prompt in a cutscene.*
 
 You can switch this off in [PC Settings](PC-Settings) (**Game** page, **Skippable cutscenes**).
 
+To skip every cutscene without pressing anything, turn on **Skip cutscenes automatically** on the same page. It is off
+to start with. Fights with button prompts still play.
+
 ## Changing keys
 
-1. In the game, open **Options**, then **PC Settings**.
+1. In the game, open **Options** (PC Settings opens).
 2. Go to the **Key bindings** page.
 3. Move to an action, such as **Reload**.
 4. Press **Enter** (or **A** on a controller). Then press the key or mouse button you want to add.
@@ -82,15 +95,17 @@ Several keys can do the same action.
 
 To put every key back as it was, choose **Reset this page** on the **Key bindings** page.
 
-PC Settings has no page for changing the controller's buttons.
+PC Settings has no page for changing the controller's buttons. A page showing what each controller button does is
+coming in a later version.
 
 ## Mouse settings
 
 On the **Controls** page of [PC Settings](PC-Settings) you can change:
 - mouse sensitivity, and sensitivity while zoomed,
-- invert mouse up and down,
+- invert vertical aim (the controller and the mouse together),
 - aim assist while using the mouse (off to start with),
 - how keyboard and mouse are used: **Auto** (follows the device you used last), **Always**, or **Off**.
 
-With **Direct** mouse aim (the default), the game's own **Camera Invert** option doesn't affect the mouse. Use
-**Invert mouse Y** in PC Settings instead.
+**Invert vertical aim** inverts the controller and the mouse together, with either mouse aim.
+
+The controller's own speed is **Controller aim speed**, on the same page.
